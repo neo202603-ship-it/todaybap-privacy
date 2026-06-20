@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>오늘의밥 개인정보 처리방침</title>
+  <meta name="description" content="오늘의밥 앱 개인정보 처리방침">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #2f2924;
+      --muted: #6f645c;
+      --line: #e8ddd3;
+      --paper: #fffaf3;
+      --panel: #ffffff;
+      --accent: #d45d4f;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif;
+      line-height: 1.72;
+      word-break: keep-all;
+    }
+    main {
+      width: min(880px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 48px 0 72px;
+    }
+    header {
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--line);
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(30px, 5vw, 46px);
+      line-height: 1.18;
+      letter-spacing: 0;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    section {
+      margin-top: 30px;
+      padding: 24px;
+      border: 1px solid var(--line);
+      background: var(--panel);
+      border-radius: 8px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 22px;
+      line-height: 1.35;
+      letter-spacing: 0;
+    }
+    p {
+      margin: 10px 0 0;
+    }
+    ul {
+      margin: 12px 0 0;
+      padding-left: 22px;
+    }
+    li + li {
+      margin-top: 8px;
+    }
+    table {
+      width: 100%;
+      margin-top: 14px;
+      border-collapse: collapse;
+      overflow-wrap: anywhere;
+      font-size: 15px;
+    }
+    th,
+    td {
+      padding: 12px 10px;
+      border: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #fff1e6;
+      color: #3b3029;
+      font-weight: 700;
+    }
+    .lead {
+      margin-top: 18px;
+      font-size: 18px;
+    }
+    .notice {
+      border-left: 4px solid var(--accent);
+    }
+    footer {
+      margin-top: 30px;
+      color: var(--muted);
+      font-size: 14px;
+      text-align: center;
+    }
+    @media (max-width: 640px) {
+      main {
+        width: min(100% - 24px, 880px);
+        padding: 32px 0 52px;
+      }
+      section {
+        padding: 18px;
+      }
+      table {
+        font-size: 14px;
+      }
+      th,
+      td {
+        padding: 10px 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>오늘의밥 개인정보 처리방침</h1>
+      <p class="meta">시행일: 2026-06-20 · 버전: 1.0</p>
+      <p class="lead">오늘의밥은 질문에 답하면서 오늘 먹을 후보를 좁히는 식사 결정 앱입니다. 오늘의밥은 계정 가입 없이 기기 안에서 후보와 결과를 처리하며, 자체 서버를 운영해 후보 목록이나 선택 결과를 수집하지 않습니다.</p>
+    </header>
+
+    <section>
+      <h2>1. 개인정보 처리 원칙</h2>
+      <p>오늘의밥은 이름, 이메일 주소, 전화번호, 주소, 정확한 위치 좌표, 결제 정보, 연락처, 사진, 마이크 녹음 파일을 앱 자체 기능으로 수집하지 않습니다.</p>
+      <p>앱 사용 과정에서 후보명, 후보 목록 번호, 선택 결과, 공유용 링크처럼 사용자가 입력하거나 앱이 생성한 정보가 기기 안에서 처리될 수 있습니다. 이러한 정보는 식사 후보 생성, 후보 목록 다시 열기, 결과 정리, 공유 기능 제공을 위해서만 사용됩니다.</p>
+    </section>
+
+    <section>
+      <h2>2. 앱에서 처리되는 정보</h2>
+      <p>오늘의밥은 아래 정보를 기기 안에서 생성하거나 저장할 수 있습니다.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>항목</th>
+            <th>처리 목적</th>
+            <th>보관 위치</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>사용자가 담은 후보 목록</td>
+            <td>식사 후보 선택과 결과 산출</td>
+            <td>기기 로컬 저장소</td>
+          </tr>
+          <tr>
+            <td>후보 목록 번호</td>
+            <td>같은 기기에 저장된 후보 목록 다시 열기</td>
+            <td>기기 로컬 저장소</td>
+          </tr>
+          <tr>
+            <td>후보 목록 식별용 poll id</td>
+            <td>후보 목록과 선택 결과 구분</td>
+            <td>기기 로컬 저장소, 공유 링크</td>
+          </tr>
+          <tr>
+            <td>선택 결과와 결과 링크</td>
+            <td>결과 화면 표시와 사용자 선택 공유</td>
+            <td>기기 로컬 저장소, 공유 링크</td>
+          </tr>
+          <tr>
+            <td>최근 후보 목록 snapshot</td>
+            <td>후보 목록 복구와 번호로 다시 열기</td>
+            <td>기기 로컬 저장소</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>위 정보는 오늘의밥 자체 서버로 전송되지 않습니다.</p>
+    </section>
+
+    <section>
+      <h2>3. 외부 공유와 제3자 전달</h2>
+      <p>오늘의밥은 사용자가 직접 선택한 경우에만 정보를 다른 앱이나 다른 기기로 전달합니다.</p>
+      <ul>
+        <li>QR 또는 후보 링크 공유: 후보명, 후보 목록, 후보 목록 식별값, 후보 목록 번호가 QR 화면이나 Android 공유 시트를 통해 전달될 수 있습니다.</li>
+        <li>결과 공유: 후보명, 선택 결과, 결과 링크가 Android 공유 시트를 통해 전달될 수 있습니다.</li>
+        <li>근처 음식점 찾기: 사용자가 버튼을 누르면 선택 메뉴명과 "음식점" 검색어가 외부 지도 앱으로 전달될 수 있습니다.</li>
+        <li>Nearby Connections: 가까운 기기와 후보 선택 또는 취합 결과를 주고받는 기능에서 후보명, 후보 목록, 선택 결과가 근거리 연결을 통해 전달될 수 있습니다.</li>
+      </ul>
+      <p>공유 이후의 처리는 사용자가 선택한 외부 앱, 지도 앱, 또는 상대 기기의 정책을 따릅니다. 오늘의밥은 개인정보를 광고, 마케팅, 판매 목적으로 제3자에게 제공하지 않습니다.</p>
+    </section>
+
+    <section>
+      <h2>4. 권한 사용</h2>
+      <p>오늘의밥은 아래 권한을 사용할 수 있습니다.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>권한</th>
+            <th>사용 목적</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Bluetooth / Nearby Wi-Fi 관련 권한</td>
+            <td>가까운 기기와 후보 선택 및 취합 결과를 주고받기 위한 주변 기기 연결</td>
+          </tr>
+          <tr>
+            <td>위치성 권한</td>
+            <td>Android 버전에 따라 Nearby Connections 주변 기기 연결을 위해 표시될 수 있음</td>
+          </tr>
+          <tr>
+            <td>진동 권한</td>
+            <td>후보 선택, 화면 전환 등 짧은 햅틱 피드백</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>위치성 권한이 표시되더라도 오늘의밥은 정확한 위치 좌표를 추적하거나 위치 기록을 저장하지 않습니다. 음식점 찾기 기능도 앱이 좌표를 수집하는 방식이 아니라, 사용자가 선택한 메뉴명과 "음식점" 검색어를 외부 지도 앱에 전달하는 방식입니다.</p>
+    </section>
+
+    <section>
+      <h2>5. 자체 서버 전송, 분석, 광고</h2>
+      <p>오늘의밥은 출시 1차 버전에서 후보 목록, 후보 목록 번호, 선택 결과, 결과 링크를 자체 서버로 전송하지 않습니다.</p>
+      <p>오늘의밥은 현재 계정 가입, 로그인, 광고 SDK, 행동 분석 SDK, 푸시 알림 서버, 결제 기능을 사용하지 않습니다. 향후 이러한 기능이 추가되면 본 처리방침과 Play Console 데이터 보안 입력을 함께 갱신합니다.</p>
+    </section>
+
+    <section>
+      <h2>6. 보관 및 삭제</h2>
+      <p>기기 로컬에 저장된 후보 목록 snapshot과 관련 정보는 후보 목록 다시 열기 기능 제공을 위해 보관됩니다.</p>
+      <p>사용자는 앱 안에서 새 후보 목록을 만들거나 기존 후보 목록을 닫아 표시 상태를 갱신할 수 있습니다. 앱을 삭제하면 Android 운영체제의 앱 삭제 절차에 따라 기기 로컬 저장 정보도 함께 삭제됩니다.</p>
+      <p>오늘의밥은 자체 서버에 사용자 데이터를 보관하지 않으므로 서버 데이터 삭제 요청 절차는 제공하지 않습니다.</p>
+    </section>
+
+    <section class="notice">
+      <h2>7. 후보 목록 번호 안내</h2>
+      <p>후보 목록 번호는 보안 인증 수단이 아닙니다. 같은 기기에 저장된 후보 목록을 다시 여는 편의 기능이며, 신원 확인이나 접근 보안을 보장하지 않습니다.</p>
+      <p>후보 목록 번호, QR, 후보 링크를 다른 사람에게 전달하면 상대방이 후보 목록 내용을 확인할 수 있으므로 공유 대상에 유의해 주세요.</p>
+    </section>
+
+    <section>
+      <h2>8. 이용자의 권리와 문의</h2>
+      <p>오늘의밥은 계정 기반 서비스를 제공하지 않고 자체 서버에 개인정보를 보관하지 않습니다. 앱에 저장된 후보 목록과 결과 정보는 사용자의 기기에서 관리됩니다.</p>
+      <p>개인정보 처리에 관한 문의, 정정 요청, 삭제 요청, 처리방침 관련 질문은 Google Play 스토어 등록정보에 표시된 개발자 연락처로 접수할 수 있습니다.</p>
+    </section>
+
+    <section>
+      <h2>9. 안전성 확보 조치</h2>
+      <p>오늘의밥은 자체 서버 전송을 사용하지 않고, 앱 데이터는 Android 앱 샌드박스와 기기 로컬 저장소 안에서 처리합니다. 앱은 백업을 허용하지 않도록 설정되어 있으며, 평문 네트워크 통신을 허용하지 않도록 설정되어 있습니다.</p>
+      <p>사용자가 Android 공유 시트, QR, 지도 앱, Nearby Connections를 통해 정보를 전달하는 경우에는 사용자가 선택한 외부 앱이나 상대 기기의 보안 환경이 함께 적용됩니다.</p>
+    </section>
+
+    <section>
+      <h2>10. 아동 개인정보</h2>
+      <p>오늘의밥은 아동을 주 대상으로 하는 앱이 아니며, 가입이나 프로필 입력을 요구하지 않습니다. 사용자가 후보명에 개인정보를 직접 입력하지 않도록 주의해 주세요.</p>
+    </section>
+
+    <section>
+      <h2>11. 처리방침 변경</h2>
+      <p>오늘의밥이 서버 동기화, 계정 기능, 광고, 분석 SDK, 정확한 위치 기반 기능, 또는 새로운 외부 전송 기능을 추가하는 경우 본 처리방침을 갱신합니다.</p>
+      <p>처리방침이 변경되면 시행일과 버전을 함께 갱신합니다.</p>
+    </section>
+
+    <footer>
+      <p>© 오늘의밥. 이 페이지는 GitHub Pages로 게시됩니다.</p>
+    </footer>
+  </main>
+</body>
+</html>
